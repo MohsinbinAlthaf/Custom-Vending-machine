@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+  font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Premium Light Theme Palette (HSL) */
+  --primary: 220 90% 55%;
+  /* Vibrant Blue */
+  --primary-glow: 220 90% 55% / 0.15;
+  --accent: 28 95% 60%;
+  /* Energetic Orange */
+  --accent-glow: 28 95% 60% / 0.15;
+  --success: 142 60% 45%;
+  --background: 220 30% 98%;
+  /* Very Light Blue/White */
+  --surface: 0 0% 100%;
+  /* Pure White */
+  --surface-hover: 220 20% 94%;
+  --text-main: 220 40% 15%;
+  /* Deep Slate */
+  --text-muted: 220 15% 45%;
+  /* Muted Slate */
+  --border: 220 20% 88%;
+  --glass: 255 255 255 / 0.7;
+  --glass-border: 255 255 255 / 0.5;
+
+  color-scheme: light;
+  color: hsl(var(--text-main));
+  background-color: hsl(var(--background));
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(circle at 0% 0%, hsl(var(--primary) / 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 100% 100%, hsl(var(--accent) / 0.08) 0%, transparent 40%),
+    hsl(var(--background));
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Custom Scrollbar for a premium light feel */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--text-muted) / 0.3);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+  outline: none;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+@import "tailwindcss";
