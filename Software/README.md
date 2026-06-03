@@ -71,3 +71,4 @@ export default defineConfig([
   },
 ])
 ```
+All rights and credits reserved to fisat Software team of vending machine https://github.com/aethon-co/VendingMachineElectron.git
